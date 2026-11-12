@@ -1,5 +1,145 @@
 [
   {
+    "name": "Bits of Whispers",
+    "link": "https://logic-masters.de/Raetselportal/Raetsel/zeigen.php?id=000VYU",
+    "author": "marty_sears",
+    "difficulty": 3,
+    "solve_date": "10. November 2026",
+    "solve_time": "21:16",
+    "solver_count": 147,
+    "rating_percent": 100
+  },
+  {
+    "name": "Mercury Drop",
+    "link": "https://logic-masters.de/Raetselportal/Raetsel/zeigen.php?id=000VY6",
+    "author": "antiknight",
+    "difficulty": 2,
+    "solve_date": "9. November 2026",
+    "solve_time": "22:22",
+    "solver_count": 125,
+    "rating_percent": 97
+  },
+  {
+    "name": "Five at a Time",
+    "link": "https://logic-masters.de/Raetselportal/Raetsel/zeigen.php?id=000VVJ",
+    "author": "lgastako",
+    "difficulty": 2,
+    "solve_date": "7. November 2026",
+    "solve_time": "07:37",
+    "solver_count": 76,
+    "rating_percent": 93
+  },
+  {
+    "name": "Sum of a Kind",
+    "link": "https://logic-masters.de/Raetselportal/Raetsel/zeigen.php?id=000VUR",
+    "author": "SingingFish",
+    "difficulty": 3,
+    "solve_date": "5. November 2026",
+    "solve_time": "23:18",
+    "solver_count": 72,
+    "rating_percent": 98
+  },
+  {
+    "name": "Cageometry",
+    "link": "https://logic-masters.de/Raetselportal/Raetsel/zeigen.php?id=000VTX",
+    "author": "Jorava",
+    "difficulty": 1,
+    "solve_date": "3. November 2026",
+    "solve_time": "11:02",
+    "solver_count": 182,
+    "rating_percent": 94
+  },
+  {
+    "name": "Long Multiplication",
+    "link": "https://logic-masters.de/Raetselportal/Raetsel/zeigen.php?id=000VU0",
+    "author": "basilicon",
+    "difficulty": 2,
+    "solve_date": "3. November 2026",
+    "solve_time": "00:12",
+    "solver_count": 60,
+    "rating_percent": 96
+  },
+  {
+    "name": "Cellmates",
+    "link": "https://logic-masters.de/Raetselportal/Raetsel/zeigen.php?id=000VRD",
+    "author": "Jorava",
+    "difficulty": 2,
+    "solve_date": "1. November 2026",
+    "solve_time": "20:32",
+    "solver_count": 77,
+    "rating_percent": 96
+  },
+  {
+    "name": "Supercilious",
+    "link": "https://logic-masters.de/Raetselportal/Raetsel/zeigen.php?id=000VQF",
+    "author": "NicoD",
+    "difficulty": 3,
+    "solve_date": "1. November 2026",
+    "solve_time": "00:35",
+    "solver_count": 134,
+    "rating_percent": 96
+  },
+  {
+    "name": "The Real Anti-Knight",
+    "link": "https://logic-masters.de/Raetselportal/Raetsel/zeigen.php?id=000VQN",
+    "author": "point01iv",
+    "difficulty": 3,
+    "solve_date": "28. Oktober 2026",
+    "solve_time": "23:22",
+    "solver_count": 159,
+    "rating_percent": 95
+  },
+  {
+    "name": "21 train",
+    "link": "https://logic-masters.de/Raetselportal/Raetsel/zeigen.php?id=000VPR",
+    "author": "gwai77",
+    "difficulty": 2,
+    "solve_date": "28. Oktober 2026",
+    "solve_time": "20:23",
+    "solver_count": 101,
+    "rating_percent": 96
+  },
+  {
+    "name": "Parity Fun 52",
+    "link": "https://logic-masters.de/Raetselportal/Raetsel/zeigen.php?id=000VNK",
+    "author": "galium_odoratum",
+    "difficulty": 2,
+    "solve_date": "25. Oktober 2026",
+    "solve_time": "21:38",
+    "solver_count": 84,
+    "rating_percent": 94
+  },
+  {
+    "name": "Sudoku Variants Series (490) - Eleven lines",
+    "link": "https://logic-masters.de/Raetselportal/Raetsel/zeigen.php?id=000VO5",
+    "author": "Richard",
+    "difficulty": 3,
+    "solve_date": "25. Oktober 2026",
+    "solve_time": "20:25",
+    "solver_count": 113,
+    "rating_percent": 95
+  },
+  {
+    "name": "2 Crosses (Antiknight Sudoku)",
+    "link": "https://logic-masters.de/Raetselportal/Raetsel/zeigen.php?id=000VNO",
+    "author": "Yoshi Baroshi",
+    "difficulty": 2,
+    "solve_date": "23. Oktober 2026",
+    "solve_time": "20:35",
+    "solver_count": 154,
+    "rating_percent": 91
+  },
+  {
+    "name": "Quad Factory",
+    "link": "https://logic-masters.de/Raetselportal/Raetsel/zeigen.php?id=000UXJ",
+    "author": "NotVeryNeat",
+    "difficulty": 1,
+    "solve_date": "22. Oktober 2026",
+    "solve_time": "21:10",
+    "solver_count": 161,
+    "rating_percent": 95
+  },
+  {
     "name": "Royalty",
     "link": "https://logic-masters.de/Raetselportal/Raetsel/zeigen.php?id=000VIK",
     "author": "jwsinclair",
@@ -6690,6 +6830,16 @@
     "rating_percent": 80
   },
   {
+    "name": "The Miracle 12",
+    "link": "https://logic-masters.de/Raetselportal/Raetsel/zeigen.php?id=000F3O",
+    "author": "Morisenseiisgod",
+    "difficulty": 4,
+    "solve_date": "10. September 2023",
+    "solve_time": "08:28",
+    "solver_count": 28,
+    "rating_percent": 79
+  },
+  {
     "name": "Searching For Secrets (Nala’s Adventures #10)",
     "link": "https://logic-masters.de/Raetselportal/Raetsel/zeigen.php?id=000F3I",
     "author": "SandraNala",
@@ -8398,6 +8548,16 @@
     "solve_time": "14:48",
     "solver_count": 7,
     "rating_percent": 80
+  },
+  {
+    "name": "Faulty Wiring / Defekte Verkabelung",
+    "link": "https://logic-masters.de/Raetselportal/Raetsel/zeigen.php?id=000BTV",
+    "author": "PDN777",
+    "difficulty": 1,
+    "solve_date": "29. Oktober 2022",
+    "solve_time": "01:11",
+    "solver_count": 202,
+    "rating_percent": 90
   },
   {
     "name": "Bilbo Bobbins Finds A Ring In Middle Earth",
